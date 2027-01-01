@@ -13,13 +13,13 @@ title: About
         <tr style="padding:0px">
             <td style="padding:2.5%;width:63%;vertical-align:middle">
             <p>
-                I am a third-year PhD student at the <a href="https://www.utoronto.ca/">University of Toronto</a>, supervised by <a href="https://www.cs.utoronto.ca/~fidler/">Sanja Fidler</a> (<a href="https://research.nvidia.com/labs/toronto-ai/">Toronto AI Lab</a>) and <a href="https://research.nvidia.com/labs/dvl/author/laura-leal-taixe/">Laura Leal-Taixé</a>(<a href="https://research.nvidia.com/labs/dvl/">DVL</a>).
+                I am a third-year PhD student at the <a href="https://www.utoronto.ca/">University of Toronto</a>, supervised by <a href="https://www.cs.utoronto.ca/~fidler/">Sanja Fidler</a> (<a href="https://www.veeda.ai/">Veeda AI</a>) and <a href="https://research.nvidia.com/labs/dvl/author/laura-leal-taixe/">Laura Leal-Taixé</a> (<a href="https://research.nvidia.com/labs/sil/">NVIDIA Spatial Intelligence Lab</a>).
             </p>
             <p>
                 Before that I've worked on machine learning models and uncertainty estimation to reason about future actions of other traffic participants for autonomous driving at <a href="https://en.wikipedia.org/wiki/Argo_AI">Argo AI (RIP)</a>.
             </p>
             <p>
-               In 2021, I graduated with a <strong>Master's degree in Computer Science</strong> at <a href="https://www.cs.cit.tum.de/en/cs/home/">Technical University of Munich</a>, focusing on machine learning and mathematics. I wrote my thesis at <a href="https://www.cs.cit.tum.de/daml/startseite/">DAML</a> working with <a href="https://www.professoren.tum.de/en/guennemann-stephan">Prof. Günnemann</a>.
+               In 2021, I graduated with a Master's degree in Computer Science at <a href="https://www.cs.cit.tum.de/en/cs/home/">Technical University of Munich</a>, focusing on machine learning and mathematics. I wrote my thesis at <a href="https://www.cs.cit.tum.de/daml/startseite/">DAML</a> working with <a href="https://sharpenb.github.io/">Bertrand Charpentier</a>, <a href="https://www.cs.cit.tum.de/en/daml/team/alumni/daniel-zuegner/">Daniel Zügner</a>, and <a href="https://www.professoren.tum.de/en/guennemann-stephan">Prof. Günnemann</a>.
             </p>
             </td>
             <td style="padding:2.5%;width:40%;max-width:40%">
@@ -42,6 +42,65 @@ title: About
     <!-- Papers -->
     <table class="publications" style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
 
+        <!-- flowbender -->
+        <tr>
+            <td class="publication-thumbnail">
+                <img src="assets/img/paper/flowbender/preview_depth.jpg" width="160" alt="FlowBender depth-to-image translation: input depth map and generated image" loading="lazy">
+            </td>
+            <td class="publication-details">
+            <a href="https://arxiv.org/abs/2606.20404">
+                <span class="papertitle">FlowBender: Feedback-Aware Training for Self-Correcting Conditional Flows</span>
+            </a>
+            <br>
+            Daniel Gilo, <strong>Sven Elflein</strong>, Ido Sobol, Or Litany
+            <br>
+            <em>ICLR</em>, 2027
+            <br>
+            <a href="https://flow-bender.github.io/">Project page</a>
+            <a href="https://github.com/DanielGilo/FlowBender">Code</a>
+            </td>
+        </tr>
+
+        <!-- metrictrail -->
+        <tr>
+            <td class="publication-thumbnail">
+                <img src="assets/img/paper/metrictrail/preview.jpg" width="160" alt="MetricTrail reconstruction of a full indoor–outdoor scene with the camera trajectory" loading="lazy">
+            </td>
+            <td class="publication-details">
+            <a href="https://arxiv.org/abs/2611.07555">
+                <span class="papertitle">MetricTrail: Revisiting the Power of Metric Depth and Local Optimization for Long-Sequence Streaming 3D Reconstruction</span>
+            </a>
+            <br>
+            Jingnan Gao, Jiahui Huang, <strong>Sven Elflein</strong>, Jianhao Zheng, Bingxin Ke, Xiaokang Yang, Yichao Yan, Laura Leal-Taixé, Qunjie Zhou, Jiawei Ren, Shengyu Huang
+            <br>
+            <em>ICLR</em>, 2027
+            <br>
+            <a href="https://research.nvidia.com/labs/sil/projects/metrictrail/">Project page</a>
+            <a href="https://github.com/nv-tlabs/vipe">Code</a>
+            </td>
+        </tr>
+
+        <!-- isekai3d_sdg -->
+        <tr>
+            <td class="publication-thumbnail">
+                <video loop muted playsinline preload="none" width="160" poster="assets/img/paper/isekai3d_sdg/preview.jpg" aria-label="Isekai3D SDG synthetic gameplay clips across six environments">
+                    <source src="assets/img/paper/isekai3d_sdg/demo.mp4" type="video/mp4">
+                    <a href="assets/img/paper/isekai3d_sdg/demo.mp4">Watch the demo</a>
+                </video>
+            </td>
+            <td class="publication-details">
+            <a href="https://arxiv.org/abs/2611.03626">
+                <span class="papertitle">Isekai3D SDG: A Platform for Diverse Synthetic Gameplay Visual Data</span>
+            </a>
+            <br>
+            Rafal Karp, Gene Liu, Shih-Hsin Li, Eric Courtemanche, Shengze Wang, Josef Spjut, David Pankratz, Mischa Kolbe, Michael Stengel, <strong>Sven Elflein</strong>, Adam Grygielski, Liwen Wu, Anjul Patney
+            <br>
+            <em>arXiv</em>, 2026
+            <br>
+            <a href="https://research.nvidia.com/publication/2026-10_isekai3d-sdg-platform-diverse-synthetic-gameplay-visual-data">Project page</a>
+            </td>
+        </tr>
+
         <!-- worldtrace -->
         <tr>
             <td class="publication-thumbnail">
@@ -61,28 +120,6 @@ title: About
             <em>NeurIPS</em>, 2026
             <br>
             <a href="https://research.nvidia.com/labs/sil/projects/WorldTrace/">Project page</a>
-            </td>
-        </tr>
-
-        <!-- flowbender -->
-        <tr>
-            <td class="publication-thumbnail">
-                <video loop muted playsinline preload="none" width="160" poster="assets/img/paper/flowbender/preview.jpg" aria-label="FlowBender textured 3D object generation">
-                    <source src="assets/img/paper/flowbender/demo.mp4" type="video/mp4">
-                    <a href="assets/img/paper/flowbender/demo.mp4">Watch the demo</a>
-                </video>
-            </td>
-            <td class="publication-details">
-            <a href="https://arxiv.org/abs/2606.20404">
-                <span class="papertitle">FlowBender: Feedback-Aware Training for Self-Correcting Conditional Flows</span>
-            </a>
-            <br>
-            Daniel Gilo, <strong>Sven Elflein</strong>, Ido Sobol, Or Litany
-            <br>
-            <em>arXiv</em>, 2026
-            <br>
-            <a href="https://flow-bender.github.io/">Project page</a>
-            <a href="https://github.com/DanielGilo/FlowBender">Code</a>
             </td>
         </tr>
 
@@ -207,7 +244,7 @@ title: About
             <br>
             Fei Xue, <strong>Sven Elflein</strong>, Laura Leal-Taixé, Qunjie Zhou
             <br>
-            <em>CVPR (Highlight)</em>, 2025
+            <em>CVPR</em>, 2025 — <span class="publication-award">Spotlight (top 3% of submissions)</span>
             <br>
             <a href="https://feixue94.github.io/matcha-project/">Project page</a>
             <a href="https://github.com/nv-dvl/matcha">Code</a>
